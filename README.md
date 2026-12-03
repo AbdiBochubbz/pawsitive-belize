@@ -65,6 +65,9 @@ The files are plain HTML, CSS, and JavaScript. There is no build step, database,
 
 ## Contributors
 
-- Abdi Bochub
-- Ian Burns
-- George Arthurs
+- Abdi B.
+- Ian R.
+- George A.
+
+Class: Human Computer Interface
+Class ID: CMPS3141
